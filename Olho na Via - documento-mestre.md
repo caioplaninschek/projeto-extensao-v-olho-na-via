@@ -110,7 +110,7 @@ RNF05: O sistema deve registrar a data e a hora de cada mudança de situação d
 | RF11 | Fora desta versão (Won't have) |
 | RF12 | Fora desta versão (Won't have) |
 
-## h) ODS escolhida (número e nome), link e justificativa
+## h) ODS escolhida (número e nome), link e justificativa em até 5 linhas
 
 **ODS 11: Cidades e Comunidades Sustentáveis.** Link: https://brasil.un.org/pt-br/sdgs
 

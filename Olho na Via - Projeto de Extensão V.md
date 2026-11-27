@@ -138,7 +138,7 @@ Quadro 2 – Matriz de rastreabilidade RF → Caso de Uso
 
 Fonte: elaborado pelo autor (2026).
 
-## h) ODS escolhida (número e nome), link e justificativa
+## h) ODS escolhida (número e nome), link e justificativa em até 5 linhas
 
 **ODS 11: Cidades e Comunidades Sustentáveis.** Link: https://brasil.un.org/pt-br/sdgs
 
