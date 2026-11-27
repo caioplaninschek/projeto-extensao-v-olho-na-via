@@ -54,7 +54,7 @@ R10. O cálculo da medição para pagar as empresas e o inventário de toda a si
 RF01: O sistema deve permitir que o cidadão registre um aviso de sinalização danificada com foto, tipo de problema e localização no mapa, com nome e telefone opcionais.
 RF02: O sistema deve permitir que o cidadão consulte a situação do aviso pelo número de protocolo gerado no registro, sem precisar se identificar.
 RF03: O sistema deve permitir que o fiscal analise o aviso pela foto e pela localização e classifique a urgência como urgente, alta ou normal.
-RF04: O sistema deve gerar a ordem de serviço assim que o fiscal classificar a urgência e encaminhá-la automaticamente à empresa contratada responsável pelo lote da via.
+RF04: O sistema deve gerar a ordem de serviço e encaminhá-la automaticamente à empresa contratada responsável pelo lote da via assim que o fiscal classificar a urgência.
 RF05: O sistema deve permitir que a empresa contratada registre a execução do reparo com foto do serviço concluído, com localização, data e hora gravadas automaticamente.
 RF06: O sistema deve permitir que o fiscal aprove ou reprove o reparo registrado, devolvendo à empresa a ordem de serviço reprovada.
 RF07: O sistema deve notificar o cidadão quando o aviso dele for resolvido, caso ele tenha informado um contato.
