@@ -6,8 +6,7 @@
 
 ## a) Nome do grupo e RA de cada integrante
 
-- **Grupo:** Olho na Via (trabalho individual).
-- **Integrante:** Caio Parada Oliveira Planinschek, RA 1240205596.
+**Grupo:** Olho na Via. **Integrantes (RA):** Caio Parada Oliveira Planinschek (1240205596), Cauã Manuel Proença de Andrade (1240109764), Emanuell Carvalho Pires (1250200198), Felipe Valentim Gabry (1240114958), Gabriel Albuquerque Varela Santarello (1240110815), Igor Rocha Lobato (1240114118) e João Victor Berçot Chabudet Cabral (1240108001).
 
 ## b) Descrição da organização e problema abordado
 
@@ -15,7 +14,7 @@ A Secretaria Municipal de Mobilidade Urbana (SEMOB) de Ipê Dourado, município 
 
 ## c) Roteiro de entrevista fictícia (perguntas e respostas)
 
-**Entrevistador:** Caio Planinschek. **Representante (personagem fictícia):** Helena Duarte, coordenadora de Fiscalização de Sinalização da SEMOB.
+**Entrevistador:** Caio Planinschek. **Representante da organização:** Gabriel Santarello, no papel de Helena Duarte (personagem fictícia), coordenadora de Fiscalização de Sinalização da SEMOB.
 
 **P1. Como os problemas de sinalização chegam hoje à secretaria?**
 R1. Pela ouvidoria, por e-mail, pelas redes sociais e por ofícios de vereadores. São cerca de 300 reclamações por mês, quase sempre sem foto e com endereço vago, como “perto do mercado”. Muitas vezes só sabemos do problema depois de um acidente.
@@ -110,11 +109,11 @@ RNF05: O sistema deve registrar a data e a hora de cada mudança de situação d
 | RF11 | Fora desta versão (Won't have) |
 | RF12 | Fora desta versão (Won't have) |
 
-## h) ODS escolhida (número e nome), link e justificativa em até 5 linhas
+## h) ODS escolhidas (número e nome), link e justificativa em até 5 linhas
 
-**ODS 11: Cidades e Comunidades Sustentáveis.** Link: https://brasil.un.org/pt-br/sdgs
+**ODS 11: Cidades e Comunidades Sustentáveis** (principal) e **ODS 16: Paz, Justiça e Instituições Eficazes** (complementar). Link: https://brasil.un.org/pt-br/sdgs
 
-O Olho na Via contribui para a meta 11.2, que trata do acesso a sistemas de transporte seguros e da melhoria da segurança rodoviária, com atenção a crianças, idosos e pessoas com deficiência. Faixas de pedestre e placas em bom estado protegem sobretudo esses grupos, e o sistema ajuda a cobrar a correção da sinalização no prazo do contrato, principalmente perto de escolas e hospitais.
+O Olho na Via contribui para a meta 11.2 (transporte seguro e segurança rodoviária, com atenção a crianças, idosos e pessoas com deficiência), porque ajuda a cobrar o reparo da sinalização no prazo do contrato, e para a meta 16.6 (instituições eficazes e transparentes), porque registra cada reparo com data, hora e foto.
 
 ---
 
@@ -144,4 +143,5 @@ O Olho na Via contribui para a meta 11.2, que trata do acesso a sistemas de tran
 
 - **ODS 11** (https://brasil.un.org/pt-br/sdgs/11): nome "Cidades e comunidades sustentáveis". Meta 11.2, literal: "Até 2030, proporcionar o acesso a sistemas de transporte seguros, acessíveis, sustentáveis e a preço acessível para todos, melhorando a segurança rodoviária por meio da expansão dos transportes públicos, com especial atenção para as necessidades das pessoas em situação de vulnerabilidade, mulheres, crianças, pessoas com deficiência e idosos".
 - **ODS 3** (https://brasil.un.org/pt-br/sdgs/3): nome "Saúde e Bem-Estar". Meta 3.6, literal: "Até 2020, reduzir pela metade as mortes e os ferimentos globais por acidentes em estradas". O prazo da meta já passou; por isso ela ficou fora do item h) (decisão de 27/11, também para caber nas 5 linhas).
+- **ODS 16** (https://brasil.un.org/pt-br/sdgs/16, acesso em 01/12/2026): nome "Paz, Justiça e Instituições Eficazes". Meta 16.6, literal: "Desenvolver instituições eficazes, responsáveis e transparentes em todos os níveis". Entrou no item h) como ODS complementar em 01/12, para alinhar o relatório ao Desafio 2.
 - **Lei 14.133/2021, art. 117** (planalto.gov.br): "A execução do contrato deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais do contrato", representantes da Administração especialmente designados; § 1º: "O fiscal do contrato anotará em registro próprio todas as ocorrências relacionadas à execução do contrato". Sustenta o ator "Fiscal do contrato". Não citado no relatório, para economizar espaço.
