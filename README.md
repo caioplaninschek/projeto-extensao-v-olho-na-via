@@ -1,0 +1,32 @@
+# Olho na Via
+
+Projeto de Extensão V da Universidade Veiga de Almeida (UVA), 2026.2, com a disciplina associada Engenharia de Software. O trabalho especifica os requisitos de um sistema web e móvel para a fiscalização da sinalização viária de um município fictício, Ipê Dourado.
+
+O relatório foi entregue no Canvas em 27/11/2026. A equipe está sendo atualizada: o trabalho começou individual e passa a ser de grupo, e os documentos ainda vão ser revisados para isso.
+
+## Arquivos
+
+| Arquivo | O que é |
+|---|---|
+| `PROJETO_DE_EXTENSAO_VI_-_ENGENHARIA_DE_SOFTWARE (2).pdf` | Enunciado da professora. O nome do arquivo diz VI, mas a disciplina é a V. |
+| `PROJETO_DE_EXTENSAO_VI_-_ENGENHARIA_DE_SOFTWARE (2).md` | Transcrição do enunciado, com as exigências de cada passo em tabelas. |
+| `Olho na Via - Projeto de Extensão V.pdf` | Relatório entregue: capa e 3 páginas com os itens a) a h) do enunciado. |
+| `Olho na Via - Projeto de Extensão V.docx` | O mesmo relatório em Word. |
+| `Olho na Via - Projeto de Extensão V.md` | Texto do relatório, de onde o .docx é gerado. |
+| `Olho na Via - documento-mestre.md` | Documento de trabalho: o conteúdo de a) a h) e dois apêndices que não vão para o PDF (de qual pergunta da entrevista sai cada requisito e quais fontes foram conferidas). |
+| `Olho na Via - casos de uso.drawio` | Diagrama de casos de uso, editável no draw.io. |
+| `Olho na Via - casos de uso.png` | O diagrama exportado, usado no item f). |
+| `MOD DESAFIO 1- MODELO CRONOGRAMA EXTENSÃO_UVA_aprovado.docx` | Modelo do cronograma da UVA, em branco. |
+
+## Desafios do Canvas
+
+| Desafio | Situação |
+|---|---|
+| 1. Cronograma | Enviado. O arquivo ainda não está no repositório. |
+| 2. Projeto de Extensão x ODS | Enviado. O arquivo ainda não está no repositório. |
+| 3. Relatório Final de Extensão | Enviado. O arquivo ainda não está no repositório. |
+| 4 e 5 | Aguardando a liberação no Canvas. |
+
+## Como alterar o relatório
+
+Edite o `.md` do relatório e gere de novo o `.docx` e o `.pdf`. Os três precisam continuar dizendo a mesma coisa, e o PDF não pode passar de 3 páginas além da capa.
