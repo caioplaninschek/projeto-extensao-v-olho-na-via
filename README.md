@@ -17,14 +17,17 @@ O relatório foi entregue no Canvas em 27/11/2026. A equipe está sendo atualiza
 | `Olho na Via - casos de uso.drawio` | Diagrama de casos de uso, editável no draw.io. |
 | `Olho na Via - casos de uso.png` | O diagrama exportado, usado no item f). |
 | `MOD DESAFIO 1- MODELO CRONOGRAMA EXTENSÃO_UVA_aprovado.docx` | Modelo do cronograma da UVA, em branco. |
+| `Olho na Via - Desafio 1 - Cronograma.pdf` | Desafio 1, como foi enviado no Canvas. |
+| `Olho na Via - Desafio 2 - Projeto de Extensão x ODS.pdf` | Desafio 2, como foi enviado no Canvas. |
+| `Olho na Via - Desafio 3 - Relatório Final de Extensão.pdf` | Desafio 3, como foi enviado no Canvas. |
 
 ## Desafios do Canvas
 
 | Desafio | Situação |
 |---|---|
-| 1. Cronograma | Enviado. O arquivo ainda não está no repositório. |
-| 2. Projeto de Extensão x ODS | Enviado. O arquivo ainda não está no repositório. |
-| 3. Relatório Final de Extensão | Enviado. O arquivo ainda não está no repositório. |
+| 1. Cronograma | Enviado. O .docx editável ainda não está no repositório. |
+| 2. Projeto de Extensão x ODS | Enviado. O .docx editável ainda não está no repositório. |
+| 3. Relatório Final de Extensão | Enviado. O .docx editável ainda não está no repositório. |
 | 4 e 5 | Aguardando a liberação no Canvas. |
 
 ## Como alterar o relatório
