@@ -4,6 +4,8 @@ subtitulo: "engenharia de requisitos de um sistema para a fiscalização da sina
 disciplina: "Engenharia de Software"
 capa_extra: "Projeto de Extensão V | Disciplina associada: Engenharia de Software"
 saida: "Olho na Via - Projeto de Extensão V"
+autores: "CAIO PARADA OLIVEIRA PLANINSCHEK - 1240205596; CAUÃ MANUEL PROENÇA DE ANDRADE - 1240109764; EMANUELL CARVALHO PIRES - 1250200198; FELIPE VALENTIM GABRY - 1240114958; GABRIEL ALBUQUERQUE VARELA SANTARELLO - 1240110815; IGOR ROCHA LOBATO - 1240114118; JOÃO VICTOR BERÇOT CHABUDET CABRAL - 1240108001"
+autor_metadados: "Grupo Olho na Via"
 formato: relatorio
 entrelinha: "simples"
 fonte_corpo: 11
@@ -14,8 +16,7 @@ portugues: revisado
 
 ## a) Nome do grupo e RA de cada integrante
 
-- **Grupo:** Olho na Via (trabalho individual).
-- **Integrante:** Caio Parada Oliveira Planinschek, RA 1240205596.
+**Grupo:** Olho na Via. **Integrantes (RA):** Caio Parada Oliveira Planinschek (1240205596), Cauã Manuel Proença de Andrade (1240109764), Emanuell Carvalho Pires (1250200198), Felipe Valentim Gabry (1240114958), Gabriel Albuquerque Varela Santarello (1240110815), Igor Rocha Lobato (1240114118) e João Victor Berçot Chabudet Cabral (1240108001).
 
 ## b) Descrição da organização e problema abordado
 
@@ -23,7 +24,7 @@ A Secretaria Municipal de Mobilidade Urbana (SEMOB) de Ipê Dourado, município 
 
 ## c) Roteiro de entrevista fictícia (perguntas e respostas)
 
-**Entrevistador:** Caio Planinschek. **Representante (personagem fictícia):** Helena Duarte, coordenadora de Fiscalização de Sinalização da SEMOB.
+**Entrevistador:** Caio Planinschek. **Representante da organização:** Gabriel Santarello, no papel de Helena Duarte (personagem fictícia), coordenadora de Fiscalização de Sinalização da SEMOB.
 
 **P1. Como os problemas de sinalização chegam hoje à secretaria?** R1. Pela ouvidoria, por e-mail, pelas redes sociais e por ofícios de vereadores. São cerca de 300 reclamações por mês, quase sempre sem foto e com endereço vago, como “perto do mercado”. Muitas vezes só sabemos do problema depois de um acidente.
 
@@ -108,7 +109,7 @@ Quadro 1 – Priorização MoSCoW dos requisitos funcionais
 | RF11 | Medição mensal para pagamento | Won’t have | Fora desta versão (P10). |
 | RF12 | Inventário de toda a sinalização | Won’t have | Fora desta versão (P10). |
 
-Fonte: elaborado pelo autor (2026).
+Fonte: elaborado pelos autores (2026).
 
 ## f) Diagrama de Casos de Uso
 
@@ -116,9 +117,9 @@ A Figura 1 representa os atores e os casos de uso do sistema.
 
 Figura 1 – Diagrama de casos de uso do Olho na Via
 
-![](Olho na Via - casos de uso.png){9.5cm}
+![](Olho na Via - casos de uso.png){7.5cm}
 
-Fonte: elaborado pelo autor (2026).
+Fonte: elaborado pelos autores (2026).
 
 ## g) Matriz de rastreabilidade RF → Caso de Uso
 
@@ -136,10 +137,10 @@ Quadro 2 – Matriz de rastreabilidade RF → Caso de Uso
 | RF05 | UC05 Registrar execução do reparo | RF11 | Fora desta versão (Won’t have) |
 | RF06 | UC06 Avaliar reparo | RF12 | Fora desta versão (Won’t have) |
 
-Fonte: elaborado pelo autor (2026).
+Fonte: elaborado pelos autores (2026).
 
-## h) ODS escolhida (número e nome), link e justificativa em até 5 linhas
+## h) ODS escolhidas (número e nome), link e justificativa em até 5 linhas
 
-**ODS 11: Cidades e Comunidades Sustentáveis.** Link: https://brasil.un.org/pt-br/sdgs
+**ODS 11: Cidades e Comunidades Sustentáveis** (principal) e **ODS 16: Paz, Justiça e Instituições Eficazes** (complementar). Link: https://brasil.un.org/pt-br/sdgs
 
-O Olho na Via contribui para a meta 11.2, que trata do acesso a sistemas de transporte seguros e da melhoria da segurança rodoviária, com atenção a crianças, idosos e pessoas com deficiência. Faixas de pedestre e placas em bom estado protegem sobretudo esses grupos, e o sistema ajuda a cobrar a correção da sinalização no prazo do contrato, principalmente perto de escolas e hospitais.
+O Olho na Via contribui para a meta 11.2 (transporte seguro e segurança rodoviária, com atenção a crianças, idosos e pessoas com deficiência), porque ajuda a cobrar o reparo da sinalização no prazo do contrato, e para a meta 16.6 (instituições eficazes e transparentes), porque registra cada reparo com data, hora e foto.
